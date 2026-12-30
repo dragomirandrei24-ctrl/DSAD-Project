@@ -1,0 +1,5 @@
+Test,Valoare,Concluzie
+det(R),7.3681e-04,Matrice nesingulara
+Bartlett (df=36),"chi2=1169.74, p=3.14e-222",Respinge H0 (R != I)
+KMO global,0.6779,Acceptabil (0.60 - 0.70)
+Validare vs sklearn,max|dif|=1.22e-15,Identic
