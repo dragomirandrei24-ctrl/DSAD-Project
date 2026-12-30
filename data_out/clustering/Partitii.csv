@@ -1,0 +1,168 @@
+country,Partitie_O,Scor_Silh_Opt,Partitie_3,Scor_Silh_k3
+Afghanistan,C2,0.4468,C1,0.5466
+Albania,C2,0.3451,C2,0.4485
+Algeria,C2,0.3686,C2,0.3708
+Angola,C2,0.3794,C2,-0.3446
+Antigua and Barbuda,C2,0.2318,C2,0.3548
+Argentina,C2,0.2181,C2,0.2893
+Armenia,C2,0.3977,C2,0.4265
+Australia,C1,0.3489,C3,0.2951
+Austria,C1,0.4131,C3,0.3559
+Azerbaijan,C2,0.343,C2,0.3469
+Bahamas,C2,0.002,C2,0.1271
+Bahrain,C1,0.0336,C3,-0.0921
+Bangladesh,C2,0.4348,C2,0.2123
+Barbados,C2,0.1719,C2,0.2983
+Belarus,C2,0.3009,C2,0.4017
+Belgium,C1,0.3234,C3,0.2586
+Belize,C2,0.3881,C2,0.4096
+Benin,C2,0.4484,C1,0.5018
+Bhutan,C2,0.4261,C2,0.3725
+Bolivia,C2,0.4712,C2,0.2697
+Bosnia and Herzegovina,C2,0.1617,C2,0.2593
+Botswana,C2,0.4124,C2,0.049
+Brazil,C2,0.2036,C2,0.2739
+Brunei,C1,0.218,C3,0.1641
+Bulgaria,C2,0.2788,C2,0.3975
+Burkina Faso,C2,0.4382,C1,0.5937
+Burundi,C2,0.3686,C1,0.4172
+Cambodia,C2,0.4641,C2,0.2572
+Cameroon,C2,0.4482,C1,0.5404
+Canada,C1,0.3904,C3,0.3371
+Cape Verde,C2,0.4172,C2,0.3628
+Central African Republic,C2,0.3841,C1,0.4931
+Chad,C2,0.3952,C1,0.5336
+Chile,C2,0.1381,C2,0.2658
+China,C2,0.3398,C2,0.4193
+Colombia,C2,0.2763,C2,0.3536
+Comoros,C2,0.4778,C1,0.3433
+"Congo, Dem. Rep.",C2,0.4008,C1,0.4588
+"Congo, Rep.",C2,0.3676,C2,-0.079
+Costa Rica,C2,0.114,C2,0.2167
+Cote d'Ivoire,C2,0.4444,C1,0.4987
+Croatia,C2,0.1333,C2,0.2661
+Cyprus,C2,-0.1687,C2,-0.0417
+Czech Republic,C2,-0.0612,C2,0.0816
+Denmark,C1,0.4192,C3,0.3727
+Dominican Republic,C2,0.4008,C2,0.38
+Ecuador,C2,0.3467,C2,0.3956
+Egypt,C2,0.4438,C2,0.2699
+El Salvador,C2,0.3954,C2,0.4375
+Equatorial Guinea,C2,0.2463,C2,-0.1263
+Eritrea,C2,0.4498,C2,-0.2384
+Estonia,C2,0.1007,C2,0.2277
+Fiji,C2,0.4195,C2,0.3363
+Finland,C1,0.3831,C3,0.319
+France,C1,0.3393,C3,0.2829
+Gabon,C2,0.3887,C2,-0.0441
+Gambia,C2,0.4682,C1,0.4385
+Georgia,C2,0.308,C2,0.3908
+Germany,C1,0.3866,C3,0.3271
+Ghana,C2,0.4958,C2,-0.2648
+Greece,C1,0.1969,C3,0.1017
+Grenada,C2,0.3778,C2,0.4208
+Guatemala,C2,0.4551,C2,0.2637
+Guinea,C2,0.4615,C1,0.503
+Guinea-Bissau,C2,0.4258,C1,0.5329
+Guyana,C2,0.4184,C2,0.2882
+Haiti,C2,0.2872,C1,0.3145
+Hungary,C2,0.072,C2,0.1925
+Iceland,C1,0.365,C3,0.2936
+India,C2,0.472,C2,0.1264
+Indonesia,C2,0.4052,C2,0.2637
+Iran,C2,0.2983,C2,0.3805
+Iraq,C2,0.4004,C2,0.0461
+Ireland,C1,0.2883,C3,0.2316
+Israel,C1,0.1295,C3,0.0263
+Italy,C1,0.3172,C3,0.2424
+Jamaica,C2,0.4035,C2,0.4552
+Japan,C1,0.3033,C3,0.2435
+Jordan,C2,0.345,C2,0.3528
+Kazakhstan,C2,0.3392,C2,0.3349
+Kenya,C2,0.4869,C1,0.2625
+Kiribati,C2,0.3559,C2,-0.1017
+Kuwait,C1,0.233,C3,0.1783
+Kyrgyz Republic,C2,0.4146,C2,0.2986
+Lao,C2,0.4961,C2,-0.0645
+Latvia,C2,0.2092,C2,0.3336
+Lebanon,C2,0.2012,C2,0.326
+Lesotho,C2,0.3058,C2,-0.179
+Liberia,C2,0.3361,C2,-0.2178
+Libya,C1,-0.1874,C3,-0.2872
+Lithuania,C2,0.1623,C2,0.2882
+Luxembourg,C1,0.2281,C3,0.2023
+"Macedonia, FYR",C2,0.3147,C2,0.4254
+Madagascar,C2,0.4964,C1,0.2865
+Malawi,C2,0.4596,C1,0.5467
+Malaysia,C2,0.1738,C2,0.273
+Maldives,C2,0.2285,C2,0.3333
+Mali,C2,0.4094,C1,0.5621
+Malta,C1,0.0724,C3,0.0228
+Mauritania,C2,0.4316,C2,-0.2032
+Mauritius,C2,0.287,C2,0.4001
+"Micronesia, Fed. Sts.",C2,0.2487,C2,0.0706
+Moldova,C2,0.2401,C2,0.307
+Mongolia,C2,0.3099,C2,0.1996
+Montenegro,C2,0.2147,C2,0.3272
+Morocco,C2,0.4326,C2,0.3803
+Mozambique,C2,0.4612,C1,0.5654
+Myanmar,C2,0.3692,C2,0.0228
+Namibia,C2,0.4488,C2,-0.0446
+Nepal,C2,0.4669,C2,0.192
+Netherlands,C1,0.3805,C3,0.3281
+New Zealand,C1,0.2715,C3,0.1922
+Niger,C2,0.3928,C1,0.5291
+Nigeria,C2,0.143,C2,-0.0598
+Norway,C1,0.3768,C3,0.3441
+Oman,C1,-0.0346,C3,-0.1231
+Pakistan,C2,0.4379,C2,-0.2176
+Panama,C2,0.1913,C2,0.2884
+Paraguay,C2,0.4052,C2,0.4375
+Peru,C2,0.3456,C2,0.3962
+Philippines,C2,0.4616,C2,0.2597
+Poland,C2,0.1377,C2,0.2759
+Portugal,C1,0.1583,C3,0.0528
+Qatar,C1,0.2549,C3,0.2272
+Romania,C2,0.2988,C2,0.4081
+Russia,C2,0.2668,C2,0.3505
+Rwanda,C2,0.3958,C1,0.211
+Samoa,C2,0.4246,C2,0.2097
+Saudi Arabia,C1,-0.0556,C3,-0.1425
+Senegal,C2,0.4818,C1,0.3558
+Serbia,C2,0.2012,C2,0.3049
+Seychelles,C2,0.1095,C2,0.1764
+Sierra Leone,C2,0.3136,C1,0.3639
+Singapore,C1,0.1408,C3,0.1088
+Slovak Republic,C2,-0.0072,C2,0.1166
+Slovenia,C2,-0.1578,C2,-0.0364
+Solomon Islands,C2,0.3961,C2,0.0747
+South Africa,C2,0.3759,C2,-0.0527
+South Korea,C2,-0.1034,C2,0.0502
+Spain,C1,0.2622,C3,0.1752
+Sri Lanka,C2,0.3373,C2,0.3214
+St. Vincent and the Grenadines,C2,0.4019,C2,0.4234
+Sudan,C2,0.4395,C2,-0.2686
+Suriname,C2,0.3629,C2,0.422
+Sweden,C1,0.4235,C3,0.3695
+Switzerland,C1,0.4151,C3,0.3769
+Tajikistan,C2,0.4817,C2,0.1186
+Tanzania,C2,0.4732,C1,0.48
+Thailand,C2,0.2643,C2,0.3687
+Timor-Leste,C2,0.3443,C2,-0.202
+Togo,C2,0.4514,C1,0.4007
+Tonga,C2,0.4326,C2,0.2057
+Tunisia,C2,0.34,C2,0.4464
+Turkey,C2,0.2422,C2,0.3393
+Turkmenistan,C2,0.3631,C2,0.19
+Uganda,C2,0.4182,C1,0.4954
+Ukraine,C2,0.3472,C2,0.4408
+United Arab Emirates,C1,0.1905,C3,0.1118
+United Kingdom,C1,0.3312,C3,0.2606
+United States,C1,0.2401,C3,0.2098
+Uruguay,C2,0.1894,C2,0.2933
+Uzbekistan,C2,0.4463,C2,0.3074
+Vanuatu,C2,0.4695,C2,0.171
+Venezuela,C2,0.1839,C2,0.2052
+Vietnam,C2,0.3106,C2,0.3898
+Yemen,C2,0.448,C2,-0.0838
+Zambia,C2,0.4474,C1,0.4858

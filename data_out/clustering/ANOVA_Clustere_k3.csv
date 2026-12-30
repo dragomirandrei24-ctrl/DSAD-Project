@@ -1,0 +1,10 @@
+Variabila,ANOVA_F,p_value,Semnificativ
+gdpp,201.95,5.84e-45,Da
+income,169.94,1.06e-40,Da
+life_expec,120.67,5.96e-33,Da
+child_mort,120.51,6.38e-33,Da
+total_fer,105.57,3.42e-30,Da
+exports,14.47,1.63e-06,Da
+health,8.83,2.28e-04,Da
+inflation,3.02,5.17e-02,Nu
+imports,1.46,2.36e-01,Nu
